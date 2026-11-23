@@ -115,3 +115,11 @@ AGE
 40    2891.50
 Name: PAGEVIEWS, dtype: float64
 ```
+
+<!-- funnel:start -->
+---
+
+**Learn data engineering:** [Databricks Lakehouse Fundamentals (Coursera)](https://www.coursera.org/learn/databricks-lakehouse-fundamentals?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=python-data-engineering-cookbook) · [Data Engineering Foundations program (edX)](https://www.edx.org/certificates/professional-certificate/ai-data-engineering-foundations?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=python-data-engineering-cookbook)
+
+More courses from [Noah Gift](https://github.com/noahgift) and Pragmatic AI Labs.
+<!-- funnel:end -->
